@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mahrous — Work</title>
+<meta name="description" content="Business analyst working in AI and automation in procurement and operations. Three systems built for a food trading and retail business in Alexandria, Egypt.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a26'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23fbfaf7' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.remove("no-js");</script>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="#work"><span class="brand-dot" aria-hidden="true"></span>Mohamed Mahrous</a>
+  <nav class="head-nav" aria-label="Documents">
+    <a class="head-cv" href="assets/Mohamed-Mahrous-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+  </nav>
+</header>
+
+<section class="hero" aria-labelledby="hero-name">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Business analyst <span aria-hidden="true">·</span> AI and automation</p>
+    <h1 class="display" id="hero-name"><span class="word">Mohamed</span> <span class="word">Mahrous</span></h1>
+    <p class="lede">I run procurement and contracts for a food trading business in Alexandria, and I build the systems the operation runs on.</p>
+    <ul class="hero-meta">
+      <li>Alexandria, Egypt</li>
+      <li>Open to relocation</li>
+    </ul>
+  </div>
+</section>
+
+<div class="tabbar-wrap">
+  <div class="tabbar" role="tablist" aria-label="Sections">
+    <a class="tab" role="tab" id="tab-work" href="#work" aria-controls="panel-work" aria-selected="true" tabindex="0" data-tab="work">Work</a>
+    <a class="tab" role="tab" id="tab-about" href="#about" aria-controls="panel-about" aria-selected="false" tabindex="-1" data-tab="about">About</a>
+    <a class="tab" role="tab" id="tab-contact" href="#contact" aria-controls="panel-contact" aria-selected="false" tabindex="-1" data-tab="contact">Contact</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work" data-panel="work">
+    <header class="panel-head">
+      <h2>Three systems I built for the business I work in.</h2>
+      <p class="deck">Each started as a process that lived in phone calls, memory or a spreadsheet. All three now run the working day.</p>
+    </header>
+
+    <aside class="note glass">
+      <p><strong>A note on the screenshots.</strong> They come from demo builds of these tools. The data in them is sample data, not the company's records. The interfaces are in Arabic because the branch teams who use them work in Arabic.</p>
+    </aside>
+
+    <article class="case">
+      <div class="case-text">
+        <p class="case-num">01</p>
+        <h3>Maintenance &amp; Asset Platform</h3>
+        <p class="case-desc">The whole maintenance operation in one place: role-based logins for each team, a six-table model covering branches, annexes, AC units tracked by serial number, maintenance logs and requests, and Excel export for the people who still live in spreadsheets. About 20 branches use it.</p>
+        <p class="stack"><span>Built with</span>FastAPI · SQLite · role-based access · Excel export</p>
+      </div>
+      <div class="case-media">
+        <figure>
+          <a class="shot" href="assets/img/maintenance-dashboard.png" target="_blank" rel="noopener">
+            <img src="assets/img/maintenance-dashboard.png" width="1440" height="980" alt="Branch dashboard in the maintenance platform: cards for fleet health and open requests, a bar chart of requests per branch, a donut chart of request status, and a line chart of maintenance spend.">
+          </a>
+          <figcaption>
+            <span class="cap">Branch dashboard: fleet health, open requests, maintenance spend. <em class="demo">Demo data.</em></span>
+            <a class="zoom" href="assets/img/maintenance-dashboard.png" target="_blank" rel="noopener">Full size <span aria-hidden="true">↗</span></a>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="assets/img/maintenance-unit-detail.png" target="_blank" rel="noopener">
+            <img src="assets/img/maintenance-unit-detail.png" width="1331" height="906" alt="One air-conditioning unit in the platform, opened to show its serial number, branch, location, install date, running status and a five-row maintenance log with costs, faults and status.">
+          </a>
+          <figcaption>
+            <span class="cap">One unit by serial number, with its full maintenance history and open request. <em class="demo">Demo data.</em></span>
+            <a class="zoom" href="assets/img/maintenance-unit-detail.png" target="_blank" rel="noopener">Full size <span aria-hidden="true">↗</span></a>
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case case--flow">
+      <div class="case-text">
+        <p class="case-num">02</p>
+        <h3>Maintenance Intake Workflow</h3>
+        <p class="case-desc">Branches used to report faults by phone, so every request arrived as a sentence in someone's memory. I replaced that with one Google Form per branch, backed by Sheets and Apps Script: each request now lands timestamped and prioritised in a single queue the team works from.</p>
+        <p class="stack"><span>Built with</span>Google Forms · Google Sheets · Apps Script</p>
+      </div>
+      <div class="flow glass" role="group" aria-label="How a maintenance request moves">
+        <p class="flow-title">How a request moves</p>
+        <ol class="flow-steps">
+          <li>
+            <span class="flow-step-num" aria-hidden="true">1</span>
+            <h4>By phone</h4>
+            <p>A branch calls maintenance. The request is written down by hand, or it is not written down at all.</p>
+          </li>
+          <li>
+            <span class="flow-step-num" aria-hidden="true">2</span>
+            <h4>One form</h4>
+            <p>Every branch fills the same form. Sheets holds the rows; Apps Script sorts and routes them.</p>
+          </li>
+          <li>
+            <span class="flow-step-num" aria-hidden="true">3</span>
+            <h4>One queue</h4>
+            <p>Each request arrives timestamped and prioritised, in a single list the team works from.</p>
+          </li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="case case-tight glass">
+      <div class="case-text">
+        <p class="case-num">03</p>
+        <h3>Inventory &amp; Assets Web App</h3>
+        <p class="stack"><span>Built with</span>FastAPI · SQLite · role-based access · Excel export</p>
+      </div>
+      <div class="case-body">
+        <p class="case-desc">Stock and asset tracking for the branches, with role-based access and Excel export. It gives management a branch-by-branch read, so shortages and recurring maintenance problems surface early instead of at the end of the quarter.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about" hidden>
+    <header class="panel-head">
+      <h2>Four years inside the operation, building for it.</h2>
+      <p class="deck">Procurement and contracts at ELDAWLIA for Trading Sweets, and the internal systems that came with it.</p>
+      <ul class="meta-row">
+        <li>Alexandria, Egypt</li>
+        <li>Open to relocation</li>
+        <li>Arabic native · English professional</li>
+      </ul>
+    </header>
+
+    <div class="about-body">
+      <figure class="portrait">
+        <img src="assets/img/portrait.jpg" width="400" height="400" alt="Portrait of Mohamed Mahrous.">
+      </figure>
+
+      <div class="about-copy">
+        <p>I live and work in Alexandria. I studied aquaculture engineering at Alexandria University, and the job I took in 2022 was in a food trading and retail business, on the sales side. That turned out to be the work I wanted: operations, numbers, and the systems underneath both.</p>
+        <p>I started with branch performance, daily sales and cash follow-up. In 2025 I moved into procurement and contracts, and in 2026 maintenance management was added on top. All three jobs had the same problem underneath. The work was real, but the record of it lived in phone calls, memory and spreadsheets that only one person understood.</p>
+        <p>So I started building. First Google Forms and Apps Script, then small Python apps with a real database behind them. In parallel I went through the Digital Egypt Builders Initiative's applied AI track, which is where the workflow thinking got a name. I am not a trained developer; I build like an operator. Map the process, cut what doesn't earn its place, ship the smallest system that holds up on a busy morning.</p>
+      </div>
+    </div>
+
+    <section class="background" aria-labelledby="bg-title">
+      <h2 class="small-head" id="bg-title">Background</h2>
+      <ol class="bg-list">
+        <li>
+          <p class="when">Sep 2026 – now</p>
+          <div>
+            <p class="kind">Role</p>
+            <p class="role">Maintenance Management</p>
+            <p class="where">Additional responsibility · ELDAWLIA for Trading Sweets</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Nov 2025 – now</p>
+          <div>
+            <p class="kind">Role</p>
+            <p class="role">Procurement &amp; Contracts Specialist</p>
+            <p class="where">ELDAWLIA for Trading Sweets</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Nov 2025 – Aug 2026</p>
+          <div>
+            <p class="kind">Training</p>
+            <p class="role">Digital Egypt Builders Initiative — Applied AI for Professionals</p>
+            <p class="where">Applied AI track</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Aug 2022 – Oct 2025</p>
+          <div>
+            <p class="kind">Role</p>
+            <p class="role">Administrative Supervisor, Sales Sector</p>
+            <p class="where">ELDAWLIA for Trading Sweets</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2018 – 2022</p>
+          <div>
+            <p class="kind">Education</p>
+            <p class="role">B.Sc. Aquaculture Engineering</p>
+            <p class="where">Faculty of Agriculture, Alexandria University · Ideal Student Award</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="toolset" aria-labelledby="tools-title">
+      <h2 class="small-head" id="tools-title">What I work with</h2>
+      <div class="tool-groups glass">
+        <div class="tool-group">
+          <p class="kind">Build</p>
+          <ul class="chips">
+            <li>Python</li><li>FastAPI</li><li>SQLite</li><li>Flask</li><li>Google Apps Script</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <p class="kind">Data</p>
+          <ul class="chips">
+            <li>Pandas</li><li>Scikit-learn</li><li>Excel</li><li>Dashboards</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <p class="kind">Practice</p>
+          <ul class="chips">
+            <li>Procurement</li><li>Contracts</li><li>Process mapping</li><li>Workflow design</li><li>AI use cases</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <section class="panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" data-panel="contact" hidden>
+    <header class="panel-head">
+      <h2>Say hello.</h2>
+      <p class="deck">A message on LinkedIn is the quickest way to reach me. Email works too.</p>
+    </header>
+
+    <div class="contact-card glass">
+      <a class="big-mail" href="mailto:m.mahrous157200@gmail.com">m.mahrous157200@gmail.com</a>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/muhammed-mahrous-" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/m4mahrous" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="assets/Mohamed-Mahrous-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></li>
+      </ul>
+      <p class="contact-meta">Alexandria, Egypt · Open to relocation</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p class="foot-meta"><span>Mohamed Mahrous · Alexandria, Egypt</span><span>Hand-written HTML, CSS and a little JavaScript.</span></p>
+</footer>
+
+</body>
+</html>
