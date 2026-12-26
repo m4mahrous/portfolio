@@ -14,6 +14,8 @@
 <script src="app.js" defer></script>
 </head>
 <body>
+<div class="read-progress" aria-hidden="true"></div>
+
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
@@ -52,7 +54,7 @@
       <p class="deck">Each started as a process that lived in phone calls, memory or a spreadsheet. All three now run the working day.</p>
     </header>
 
-    <aside class="note glass">
+    <aside class="note glass spot">
       <p><strong>A note on the screenshots.</strong> They come from demo builds of these tools. The data in them is sample data, not the company's records. The interfaces are in Arabic because the branch teams who use them work in Arabic.</p>
     </aside>
 
@@ -68,6 +70,7 @@
         <figure>
           <a class="shot" href="assets/img/maintenance-dashboard.png" target="_blank" rel="noopener">
             <img src="assets/img/maintenance-dashboard.png" width="1440" height="980" alt="Branch dashboard in the maintenance platform: cards for fleet health and open requests, a bar chart of requests per branch, a donut chart of request status, and a line chart of maintenance spend.">
+            <span class="shot-tag" aria-hidden="true">Open full size</span>
           </a>
           <figcaption>
             <span class="cap">Branch dashboard: fleet health, open requests, maintenance spend. <em class="demo">Demo data.</em></span>
@@ -77,6 +80,7 @@
         <figure>
           <a class="shot" href="assets/img/maintenance-unit-detail.png" target="_blank" rel="noopener">
             <img src="assets/img/maintenance-unit-detail.png" width="1331" height="906" alt="One air-conditioning unit in the platform, opened to show its serial number, branch, location, install date, running status and a five-row maintenance log with costs, faults and status.">
+            <span class="shot-tag" aria-hidden="true">Open full size</span>
           </a>
           <figcaption>
             <span class="cap">One unit by serial number, with its full maintenance history and open request. <em class="demo">Demo data.</em></span>
@@ -93,7 +97,7 @@
         <p class="case-desc">Branches used to report faults by phone, so every request arrived as a sentence in someone's memory. I replaced that with one Google Form per branch, backed by Sheets and Apps Script: each request now lands timestamped and prioritised in a single queue the team works from.</p>
         <p class="stack"><span>Built with</span>Google Forms · Google Sheets · Apps Script</p>
       </div>
-      <div class="flow glass" role="group" aria-label="How a maintenance request moves">
+      <div class="flow glass spot" role="group" aria-label="How a maintenance request moves">
         <p class="flow-title">How a request moves</p>
         <ol class="flow-steps">
           <li>
@@ -115,7 +119,7 @@
       </div>
     </article>
 
-    <article class="case case-tight glass">
+    <article class="case case-tight glass spot">
       <div class="case-text">
         <p class="case-num">03</p>
         <h3>Inventory &amp; Assets Web App</h3>
@@ -135,24 +139,27 @@
 
       <ul class="series-cards">
         <li>
-          <a class="series-card glass" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
+          <a class="series-card glass spot lift" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
             <p class="series-meta"><span>Episode 07</span><span class="series-time">7:31</span></p>
             <h3>You Built the AI Workflow. Now Try to Break It</h3>
             <p class="series-line">A workflow isn't ready because it works. It's ready when you know how it fails.</p>
+            <span class="series-watch">Watch on YouTube <span aria-hidden="true">↗</span></span>
           </a>
         </li>
         <li>
-          <a class="series-card glass" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
+          <a class="series-card glass spot lift" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
             <p class="series-meta"><span>Episode 08</span><span class="series-time">7:56</span></p>
             <h3>How to Build a Complete AI Solution</h3>
             <p class="series-line">The whole method end to end on one business problem, including knowing when the answer is not AI at all.</p>
+            <span class="series-watch">Watch on YouTube <span aria-hidden="true">↗</span></span>
           </a>
         </li>
         <li>
-          <a class="series-card glass" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
+          <a class="series-card glass spot lift" href="https://www.youtube.com/playlist?list=PLCw0okhvEceA" target="_blank" rel="noopener">
             <p class="series-meta"><span>Episode 04</span><span class="series-time">3:40</span></p>
             <h3>Don't Start With AI, Start With the Workflow</h3>
             <p class="series-line">Scoring use cases on business impact, implementation effort, risk and data readiness, and picking the invoice-classification job over the chatbot.</p>
+            <span class="series-watch">Watch on YouTube <span aria-hidden="true">↗</span></span>
           </a>
         </li>
       </ul>
@@ -233,7 +240,7 @@
 
     <section class="toolset" aria-labelledby="tools-title">
       <h2 class="small-head" id="tools-title">What I work with</h2>
-      <div class="tool-groups glass">
+      <div class="tool-groups glass spot">
         <div class="tool-group">
           <p class="kind">Build</p>
           <ul class="chips">
@@ -262,8 +269,15 @@
       <p class="deck">A message on LinkedIn is the quickest way to reach me. Email works too.</p>
     </header>
 
-    <div class="contact-card glass">
-      <a class="big-mail" href="mailto:m.mahrous157200@gmail.com">m.mahrous157200@gmail.com</a>
+    <div class="contact-card glass spot">
+      <div class="copy-row">
+        <a class="big-mail" href="mailto:m.mahrous157200@gmail.com">m.mahrous157200@gmail.com</a>
+        <button class="copy-btn" type="button" data-copy="m.mahrous157200@gmail.com">
+          <span class="copy-dot" aria-hidden="true"></span>
+          <span class="copy-label">Copy email</span>
+        </button>
+        <span class="copy-live" role="status" aria-live="polite"></span>
+      </div>
       <ul class="contact-links">
         <li><a href="https://www.linkedin.com/in/mohamed-mahrous-eg" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://github.com/m4mahrous" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
